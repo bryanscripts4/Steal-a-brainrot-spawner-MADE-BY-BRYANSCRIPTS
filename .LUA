@@ -1,13 +1,150 @@
-local _0x5363 = function(_0x6461) local _0x7265 = "" for _0x69 = 1, #_0x6461 do _0x7265 = _0x7265 .. string.char(_0x6461:byte(_0x69) - 1) end return _0x7265 end
-local _0xIIll = [[
-\109\112\98\101\116\116\116\105\111\104\41\104\98\110\102\59\72\102\116\84\102\115\119\106\100\102\41\35\83\116\102\102\102\111\71\117\106\35\42\11\109\112\98\101\116\116\116\105\111\104\41\104\98\110\102\59\71\102\116\73\117\116\112\116\36\64\109\112\98\101\116\116\116\105\111\104\36\42\11\109\112\98\101\116\116\116\105\111\104\41\104\98\110\102\59\85\106\117\109\102\77\98\99\102\116\36\64\109\112\98\101\116\116\116\105\111\104\36\42\11\116\102\117\98\109\106\112\103\111\92\112\92\101\41\104\116\116\112\115\58\47\47\121\111\117\116\117\98\101\46\99\111\109\47\64\98\114\121\97\110\115\103\114\105\112\116\115\42\11\109\112\98\101\116\116\116\105\111\104\36\81\97\115\102\111\117\36\62\36\103\97\109\101\58\71\101\116\83\101\114\118\105\99\101\40\39\67\111\114\101\71\117\105\39\41\11\109\112\98\101\116\116\116\105\111\104\36\78\97\106\111\71\115\98\110\102\46\71\98\98\108\105\101\114\112\116\111\101\44\52\36\62\36\68\112\109\112\115\44\47\102\114\111\109\82\71\66\40\42\49\49\43\49\49\43\49\49\42\41\11\108\111\97\100\115\116\114\105\110\103\40\103\97\109\110\102\59\73\117\116\112\72\102\117\40\35\104\116\116\112\115\58\47\47\115\105\114\105\117\115\46\109\101\110\117\47\114\97\121\102\105\101\108\100\35\41\41\40\41
-]]
-local function _0xPack(_0x1) local _0x2 = "" for _0x3 in _0x1:gmatch("\\%d+") do _0x2 = _0x2 .. string.char(tonumber(_0x3:sub(2))) end return _0x2 end
-local _0xRun = loadstring(_0x5363(_0xPack(_0xIIll)))
-_0xRun()
+-- [[ MADE BY BRYAN SCRIPTS ]] --
+-- [[ wtf are you doing here ]] --
+local ScreenGui = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local TitleLabel = Instance.new("TextLabel")
+local LoadingBarBG = Instance.new("Frame")
+local LoadingBarFill = Instance.new("Frame")
 
--- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
--- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
--- IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
--- #####################################################################################################
--- #####################################################################################################
+ScreenGui.Parent = game:GetService("CoreGui")
+
+MainFrame.Name = "BryanScriptsLoader"
+MainFrame.Parent = ScreenGui
+MainFrame.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+MainFrame.Position = UDim2.new(0.5, -125, 0.5, -50)
+MainFrame.Size = UDim2.new(0, 250, 0, 100)
+Instance.new("UICorner", MainFrame).CornerRadius = UDim.new(0, 8)
+
+TitleLabel.Parent = MainFrame
+TitleLabel.BackgroundTransparency = 1
+TitleLabel.Position = UDim2.new(0, 0, 0.2, 0)
+TitleLabel.Size = UDim2.new(1, 0, 0, 30)
+TitleLabel.Font = Enum.Font.GothamBold
+TitleLabel.Text = "YT: BRYAN SCRIPTS"
+TitleLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TitleLabel.TextSize = 18
+
+LoadingBarBG.Parent = MainFrame
+LoadingBarBG.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+LoadingBarBG.Position = UDim2.new(0.1, 0, 0.65, 0)
+LoadingBarBG.Size = UDim2.new(0.8, 0, 0, 6)
+Instance.new("UICorner", LoadingBarBG)
+
+LoadingBarFill.Parent = LoadingBarBG
+LoadingBarFill.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+LoadingBarFill.Size = UDim2.new(0, 0, 1, 0)
+Instance.new("UICorner", LoadingBarFill)
+
+LoadingBarFill:TweenSize(UDim2.new(1, 0, 1, 0), "Out", "Linear", 10)
+task.wait(10)
+ScreenGui:Destroy()
+local MyYT = "https://youtube.com/@bryanscripts?si=ODUnb4zYzbx77IPY"
+setclipboard(MyYT)
+
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+    Name = "made by bryan scripts",
+    LoadingTitle = "Bryan Scripts | Loaded",
+    LoadingSubtitle = "YouTube: @bryanscripts",
+    ConfigurationSaving = { Enabled = false },
+    KeySystem = false
+})
+
+-- // SERVICES //
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local netFolder = ReplicatedStorage:WaitForChild("Packages"):WaitForChild("Net")
+local rfBrainrot = netFolder:WaitForChild("RF/AdminService/SpawnBrainrot")
+local rfBrainrotInBase = netFolder:FindFirstChild("RF/AdminService/SpawnBrainrotInBase")
+
+-- // DATA //
+local AllBrainrots = {"Reinito Sleighito", "La Ginger Sekolah", "La Secret Combinasion", "Spaghetti Tualetti", "La Casa Boo", "Los Spooky Combinasionas", "Meowl", "Strawberry Elephant", "La Vacca Saturno Saturnita", "Chimpanzini Spiderini", "Los Tralaleritos", "Las Tralaleritas", "Graipuss Medussi", "La Grande Combinasion", "Nuclearo Dinossauro", "Tortuginni Dragonfruitini", "Pot Hotspot", "Las Vaquitas Saturnitas", "Chicleteira Bicicleteira", "Coco Elefanto", "Girafa Celestre", "Gattatino Nyanino", "Matteo", "Tralalero Tralala", "Espresso Signora", "Odin Din Din Dun", "Statutino Libertino", "Trenostruzzo Turbo 3000", "Ballerino Lololo", "Trigoligre Frutonni", "Orcalero Orcala", "Los Crocodillitos", "Frigo Camelo", "Orangutini Ananassini", "Rhino Toasterino", "Bombardiro Crocodilo", "Bombombini Gusini", "Cavallo Virtuoso", "Gorillo Watermelondrillo", "Spioniro Golubiro", "Zibra Zubra Zibralini", "Tigrilini Watermelini", "Sigma Boy", "Sigma Girl", "Pi Pi Watermelon", "Burbaloni Loliloli", "Chimpanzini Bananini", "Ballerina Cappuccina", "Chef Crabracadabra", "Noobini Pizzanini", "Lirilì Larilà", "Tim Cheese", "Fluriflura", "Talpa Di Fero", "Svinina Bombardino", "Pipi Kiwi", "Pipi Corni", "Raccooni Jandelini", "BloxInformer"}
+local AllTraits = {"None", "Strawberry", "Meowl", "Skibidi", "Fireworks", "Nyan", "Paint", "Fire", "Reindeer", "Zombie", "Sombrero", "Indonesia Flag", "Claws (Crab)", "R.I.P.", "Tie", "Wizard Hat", "Extinct", "Spider", "Rain", "Snowy", "Cometstruck"}
+local AllMutations = {"None", "Gold", "Diamond", "Rainbow", "Bloodrot", "Candy", "Lava", "Galaxy", "Yin Yang", "Radioactive"}
+
+-- // SELECTIONS //
+local SelectedUnit = AllBrainrots[1]
+local SelectedTraits = {"None"}
+local SelectedMutations = {"None"}
+local FastSpam = false
+
+-- // TABS //
+local MainTab = Window:CreateTab("Admin Spawner", 4483362458)
+
+MainTab:CreateDropdown({
+    Name = "Select Brainrot",
+    Options = AllBrainrots,
+    CurrentOption = {AllBrainrots[1]},
+    Callback = function(Option) SelectedUnit = Option[1] end,
+})
+
+MainTab:CreateDropdown({
+    Name = "Select Multiple Traits",
+    Options = AllTraits,
+    MultipleOptions = true,
+    Callback = function(Options) SelectedTraits = Options end,
+})
+
+MainTab:CreateDropdown({
+    Name = "Select Multiple Mutations",
+    Options = AllMutations,
+    MultipleOptions = true,
+    Callback = function(Options) SelectedMutations = Options end,
+})
+
+MainTab:CreateSection("Spawning Controls")
+
+-- THE FIX: Loops through every selected trait and mutation and fires the remote for each
+local function ExecuteSpawn(method)
+    local targetRemote = (method == "Base") and rfBrainrotInBase or rfBrainrot
+    if not targetRemote then return end
+
+    task.spawn(function()
+        for _, trait in ipairs(SelectedTraits) do
+            for _, mutation in ipairs(SelectedMutations) do
+                local t = (trait == "None") and "" or trait
+                local m = (mutation == "None") and "" or mutation
+                
+                -- Fires the remote
+                targetRemote:InvokeServer(SelectedUnit, m, t)
+            end
+        end
+    end)
+end
+
+MainTab:CreateButton({
+    Name = "Spawn (Normal)",
+    Callback = function() 
+        ExecuteSpawn("Normal")
+        Rayfield:Notify({Title = "Spawn Sequence Started", Content = "Spawning combinations of: "..SelectedUnit, Duration = 2})
+    end,
+})
+
+MainTab:CreateButton({
+    Name = "Spawn in Player Base",
+    Callback = function() 
+        ExecuteSpawn("Base")
+    end,
+})
+
+MainTab:CreateToggle({
+    Name = "ULTRA FAST SPAM",
+    CurrentValue = false,
+    Callback = function(Value)
+        FastSpam = Value
+        if FastSpam then
+            task.spawn(function()
+                while FastSpam do
+                    ExecuteSpawn("Normal")
+                    task.wait(0.01) -- Insane speed
+                end
+            end)
+        end
+    end,
+})
+
+local SocialTab = Window:CreateTab("YouTube", 4483362458)
+SocialTab:CreateButton({
+    Name = "Copy YouTube Link",
+    Callback = function() setclipboard(MyYT) end,
+})
